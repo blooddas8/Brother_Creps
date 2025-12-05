@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <title>Carta - Brothers Creps</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <img src="imagenes_brother_creps/prueba_logo.jpg" alt="BROTHERS CREPS" class="logo">
+    <h1>BROTHERS CREPS Carta</h1>
+    <p>Explora nuestra deliciosa selección de crepas, postres y alimentos</p>
+    <p>¡Mmm... Delicioso!</p>
+
+    <!-- Selector de Categorías -->
+    <div class="category-selector">
+        <h2>¿Qué te gustaría ver?</h2>
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="todos">Ver Todo 🍽️</button>
+            <button class="category-btn" data-category="crepas-dulces">Crepas Dulces 🥞</button>
+            <button class="category-btn" data-category="waffles">Waffles 🧇</button>
+            <button class="category-btn" data-category="pasteles">Pasteles 🍰</button>
+            <button class="category-btn" data-category="bebidas">Bebidas ☕</button>
+            <button class="category-btn" data-category="alimentos">Alimentos 🌭</button>
+        </div>
+    </div>
+
+    <div class="carta">
+        <h2 class="show" data-section="crepas-dulces">Crepas Dulces</h2>
+
+        <div class="producto show" data-category="crepas-dulces">
+            <h3>Crepa Sencilla <span class="precio">$30</span></h3>
+            <img src="imagenes_brother_creps/crepa_sencilla.jpg" alt="Crepa_Sencilla">
+            <p class="img_representativa">Imagen Representativa</p>
+
+            <h4>Relleno de dulce</h4>
+            <ul>
+                <li>Nutella</li>
+                <li>Mermelada (Fresa o Zarza)</li>
+                <li>Lechera</li>
+                <li>Queso Philadelphia</li>
+                <li>Cajeta</li>
+            </ul>
+        </div>
+
+        <div class="producto show" data-category="crepas-dulces">
+            <h3>Crepa con relleno de Fruta</h3>
+            <ul class="opciones-precio">
+                <li>Con 1 fruta <span class="precio">$38</span></li>
+                <li>Con 2 frutas <span class="precio">$45</span></li>
+                <li>Con 3 frutas <span class="precio">$55</span></li>
+            </ul>
+            <img src="imagenes_brother_creps/Crepa_con_fruta.webp" alt="Crepa con fruta">
+            <p class="img_representativa">Imagen Representativa</p>
+
+            <h4>Relleno de Fruta</h4>
+            <ul>
+                <li>Durazno</li>
+                <li>Fresa</li>
+                <li>Nuez</li>
+                <li>Plátano</li>
+            </ul>
+        </div>
+
+        <div class="producto show" data-category="crepas-dulces">
+            <h3>Crepas Saladas <span class="precio">$45</span></h3>
+            <img src="imagenes_brother_creps/crepa_salada.webp" alt="crepa_salada">
+            <p class="img_representativa">Imagen Representativa</p>
+            <ul>
+                <li>Hawaiana</li>
+                <li>Pepperoni</li>
+                <li>Tres Quesos</li>
+            </ul>
+        </div>
+
+        <h2 class="show" data-section="waffles">Waffles</h2>
+
+        <div class="producto show" data-category="waffles">
+            <h3>Waffles</h3>
+            <img src="imagenes_brother_creps/wafle.jpg" alt="wafle">
+            <p class="img_representativa">Imagen Representativa</p>
+            <ul class="opciones-precio">
+                <li>Con base y fruta <span class="precio">$40</span></li>
+                <li>Con helado <span class="precio">$45</span></li>
+            </ul>
+        </div>
+
+        <h2 class="show" data-section="pasteles">Rebanadas de Pasteles</h2>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Flan Napolitano <span class="precio">$30</span></h3>
+            <img src="imagenes_brother_creps/flan napolitano.jpg" alt="Flan Napolitano">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Cheesecake de Cajeta con Nuez y Coco <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Cheskey de cajeta con nuez y coco.jpg" alt="Cheesecake de Cajeta">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Red Velvet con Queso Philadelphia y Mermelada de Zarzamora <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Red velvet con  queso Philadelphia y relleno de mermelada de zarzamora.jpg"
+                alt="Red Velvet">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Zanahoria con Nuez, Coco y Queso Philadelphia <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Pastel de zanahoria con nuez coco y queso Philadelphia.jpg"
+                alt="Pastel de Zanahoria">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Tres Leches Relleno de Durazno y Nuez <span class="precio">$30</span></h3>
+            <img src="imagenes_brother_creps/Pastel de tres leches relleno de durazno y nuez.jpg"
+                alt="Tres Leches Durazno">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Chocolate Relleno de Mazapán <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Pastel de chocolate relleno de mazapán.jpg" alt="Chocolate Mazapán">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Chocoflan <span class="precio">$35</span></h3>
+            <img src="imagenes_brother_creps/chocoflan.jpg" alt="Chocoflan">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Tres Leches Relleno de Durazno y Coco <span class="precio">$30</span></h3>
+            <img src="imagenes_brother_creps/Pastel de tres leches relleno de durazno y coco.jpg"
+                alt="Tres Leches Durazno Coco">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Chocolate Relleno de Snickers <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Pastel de chocolate relleno de Snickers.jpg" alt="Chocolate Snickers">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Chocolate Relleno de Cereza <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Po pastel de chocolate relleno de cereza.jpg" alt="Chocolate Cereza">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Zanahoria Rellena de Cereza, Coco y Nuez <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Pastel de zanahoria rellena de cereza coco y nuez.jpg"
+                alt="Zanahoria Cereza">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Tres Leches con Relleno de Fresa y Nuez <span class="precio">$30</span></h3>
+            <img src="imagenes_brother_creps/Pastel de tres leches con relleno de fresa y nuez.jpg"
+                alt="Tres Leches Fresa">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <div class="producto show" data-category="pasteles">
+            <h3>Pastel de Chocolate Relleno de Fresa y Nuez <span class="precio">$38</span></h3>
+            <img src="imagenes_brother_creps/Pastel de chocolate relleno de fresa y nuez.jpg" alt="Chocolate Fresa">
+            <p class="Importante">Pregunte por su existencia ya que esta Disponible solo en ciertos días</p>
+        </div>
+
+        <h2 class="show" data-section="bebidas">Bebidas</h2>
+
+        <div class="producto show" data-category="bebidas">
+            <h3>Frappe</h3>
+            <img src="imagenes_brother_creps/frappe.webp" alt="Frappe">
+            <p class="img_representativa">Imagen Representativa</p>
+            <ul class="menu-items">
+                <li>Chocolate <span class="precio">$40</span></li>
+                <li>Café <span class="precio">$40</span></li>
+                <li>Capuchino <span class="precio">$40</span></li>
+                <li>Moka <span class="precio">$40</span></li>
+                <li>Gansito <span class="precio">$45</span></li>
+                <li>Snickers <span class="precio">$45</span></li>
+                <li>Choco-Menta <span class="precio">$45</span></li>
+                <li>Fresa <span class="precio">$45</span></li>
+                <li>Oreo <span class="precio">$45</span></li>
+                <li>Mazapán <span class="precio">$45</span></li>
+            </ul>
+        </div>
+
+        <div class="producto show" data-category="bebidas">
+            <h3>Malteada <span class="precio">$40</span></h3>
+            <img src="imagenes_brother_creps/malteadas.jpg" alt="Malteada">
+            <p class="img_representativa">Imagen Representativa</p>
+            <ul>
+                <li>Fresa</li>
+                <li>Chocolate</li>
+            </ul>
+        </div>
+
+        <div class="producto show" data-category="bebidas">
+            <h3>Agua Cremosa <span class="precio">$25</span></h3>
+            <img src="imagenes_brother_creps/agua_cremosa_fresa.webp" alt="Agua Cremosa">
+            <p class="img_representativa">Imagen Representativa</p>
+            <ul>
+                <li>Fresa 1/2 litro</li>
+            </ul>
+        </div>
+
+        <div class="producto show" data-category="bebidas">
+            <h3>Café</h3>
+            <img src="imagenes_brother_creps/cafe.jpg" alt="Café">
+            <p class="img_representativa">Imagen Representativa</p>
+            <ul class="menu-items">
+                <li>Capuchino <span class="precio">$30</span></li>
+                <li>Moka <span class="precio">$30</span></li>
+                <li>Café con leche <span class="precio">$30</span></li>
+                <li>Chocolate <span class="precio">$30</span></li>
+                <li>Café de olla <span class="precio">$20</span></li>
+            </ul>
+        </div>
+
+        <h2 class="show" data-section="alimentos">Alimentos</h2>
+
+        <div class="producto show" data-category="alimentos">
+            <h3>Hot Dogs</h3>
+            <img src="imagenes_brother_creps/hot_dog.webp" alt="Hot Dog">
+            <p class="img_representativa">Imagen Representativa</p>
+
+            <div class="hotdog-option">
+                <h4>Sencillo <span class="precio">$25</span></h4>
+                <ul>
+                    <li>Salchicha</li>
+                    <li>Tocino</li>
+                </ul>
+            </div>
+
+            <div class="hotdog-option">
+                <h4>Especial <span class="precio">$35</span></h4>
+                <ul>
+                    <li>Salchicha</li>
+                    <li>Tocino</li>
+                    <li>Jamón</li>
+                    <li>Queso Amarillo</li>
+                    <li>Piña</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-title">BROTHERS CREPS</p>
+            <div class="footer-divider"></div>
+            <p class="footer-credit">Página creada por</p>
+            <img src="imagenes_brother_creps/WebFusion.jpg" alt="WebFusion" class="footer-logo">
+            <p class="footer-year">© 2024 - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // Sistema de filtrado de categorías
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            const productos = document.querySelectorAll('.producto');
+            const secciones = document.querySelectorAll('.carta h2');
+
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const selectedCategory = this.getAttribute('data-category');
+
+                    // Remover clase active de todos los botones
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Agregar clase active al botón seleccionado
+                    this.classList.add('active');
+
+                    // Scroll suave hacia la carta
+                    document.querySelector('.carta').scrollIntoView({ 
+                        behavior: 'smooth', 
+                        block: 'start' 
+                    });
+
+                    // Mostrar productos según la categoría
+                    if (selectedCategory === 'todos') {
+                        // Mostrar todo
+                        productos.forEach(p => p.classList.add('show'));
+                        secciones.forEach(s => s.classList.add('show'));
+                    } else {
+                        // Ocultar todo primero
+                        productos.forEach(p => p.classList.remove('show'));
+                        secciones.forEach(s => s.classList.remove('show'));
+
+                        // Mostrar solo la categoría seleccionada
+                        productos.forEach(p => {
+                            if (p.getAttribute('data-category') === selectedCategory) {
+                                p.classList.add('show');
+                            }
+                        });
+
+                        // Mostrar el título de la sección
+                        secciones.forEach(s => {
+                            if (s.getAttribute('data-section') === selectedCategory) {
+                                s.classList.add('show');
+                            }
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

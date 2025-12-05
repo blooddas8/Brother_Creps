@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BROTHERS CREPS</title>
+</head>
+
+<body>
+    <h1>BROTHERS CREPS</h1>
+    <p>Crepas y algo más</p>
+    <p>¡Mmm... Delicioso!</p>
+    <p>bienvenido a BROTHERS CREPS aqui encontraras los mejores postres y comidas que te puedes imaginar</p>
+    <h2>Crepas Dulces</h2>
+    <div class="app">
+
+        <!-- SIDEBAR CATEGORIES -->
+        <aside class="sidebar">
+            <strong>Categorías</strong>
+            <div class="categories" id="categories" style="margin-top:10px">
+                <!-- Filled by JS -->
+            </div>
+            <hr style="margin:12px 0">
+            <div style="font-size:13px;color:var(--muted)">Toca un producto para abrir opciones y agregar al carrito.
+            </div>
+        </aside>
+
+        <main class="main">
+
+            <div id="sections"></div>
+
+        </main>
+
+        <!-- CARRITO -->
+        <aside class="cart">
+            <h3>Carrito</h3>
+            <div class="cart-list" id="cart-list">
+                <!-- items -->
+            </div>
+
+            <div class="total">
+                <div>Total</div>
+                <div id="cart-total">$0.00</div>
+            </div>
+
+            <div class="cart-actions">
+                <button class="btn" onclick="checkout()">Pagar</button>
+                <button class="btn secondary" onclick="clearCart()">Limpiar</button>
+            </div>
+        </aside>
+    </div>
+
+
+    <div class="modal-back" id="modal-back">
+        <div class="modal" id="product-modal">
+            <!-- filled dynamically -->
+        </div>
+    </div>
+
+    <footer>© 2025 Brothers Creps — Todos los derechos reservados.</footer>
+
+
+</body>
+
+</html>
